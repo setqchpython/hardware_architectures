@@ -44,3 +44,5 @@
 * [Синтез логических схем](practice/02_io_systems/logic_gates/report.md)
 
 * [Самостоятельная работа по архитектуре](practice/02_io_systems/independent_work/report.md)
+
+* [Навигация в BIOS и UEFI](practice/03_bios/bios_uefi/report.md)
