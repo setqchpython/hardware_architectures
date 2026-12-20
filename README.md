@@ -46,3 +46,5 @@
 * [Самостоятельная работа по архитектуре](practice/02_io_systems/independent_work/report.md)
 
 * [Навигация в BIOS и UEFI](practice/03_bios/bios_uefi/report.md)
+
+* [Диагностика параметров UEFI](practice/03_bios/uefi_bios_diagnostics/report.md)
