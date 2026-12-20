@@ -28,3 +28,5 @@
 ## Задания из журнала
 
 * [№09. Аппаратная диагностика](homework/02_hardware/diagnostics/report.md)
+
+* [№83. Измерение производительности процессора](practice/01_processor_memory/cpu_benchmark/report.md)
