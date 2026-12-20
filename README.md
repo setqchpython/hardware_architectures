@@ -40,3 +40,5 @@
 * [Управление памятью](practice/01_processor_memory/memory_managment/report.md)
 
 * [Организация ввода-вывода](practice/02_io_systems/input_output_systems/report.md)
+
+* [Синтез логических схем](practice/02_io_systems/logic_gates/report.md)
