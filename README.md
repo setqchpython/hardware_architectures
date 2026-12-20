@@ -20,3 +20,5 @@
 * [Сборка ПК для 1440p](homework/02_hardware/pc_assembly/report.md)
 
 * [Блок питания и охлаждение](homework/02_hardware/power_and_cooling/report.md)
+
+* [Аппаратная виртуализация](homework/02_hardware/virtualization_io/report%20hard%20virt.md)
