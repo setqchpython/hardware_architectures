@@ -24,3 +24,7 @@
 * [Аппаратная виртуализация](homework/02_hardware/virtualization_io/report%20hard%20virt.md)
 
 * [Интерфейсы и топологии ввода-вывода](homework/02_hardware/virtualization_io/report%20i-o%20system.md)
+
+## Задания из журнала
+
+* [№09. Аппаратная диагностика](homework/02_hardware/diagnostics/report.md)
