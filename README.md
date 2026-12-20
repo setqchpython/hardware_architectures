@@ -16,3 +16,5 @@
 * [Архитектура GPU](homework/02_hardware/gpu_architecture/report.md)
 
 * [Накопители и оперативная память](homework/02_hardware/memory_tasks/report.md)
+
+* [Сборка ПК для 1440p](homework/02_hardware/pc_assembly/report.md)
