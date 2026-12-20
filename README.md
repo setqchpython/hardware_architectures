@@ -6,3 +6,7 @@
 | Дисциплина | Архитектура аппаратных средств |
 
 [Образец структуры и условия](https://github.com/VMGavrilov/hardware_architectures/tree/30114edb3167d5b8e4686f18f505e0d70271f6f9). В каждой папке есть описание задания и отчёт.
+
+## Домашние задания
+
+* [Интерфейсы передачи данных](homework/01_basics/data_interfaces/report.md)
