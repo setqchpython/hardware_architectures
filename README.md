@@ -14,3 +14,5 @@
 * [Булевы выражения](homework/01_basics/logic_expressions/report.md)
 
 * [Архитектура GPU](homework/02_hardware/gpu_architecture/report.md)
+
+* [Накопители и оперативная память](homework/02_hardware/memory_tasks/report.md)
