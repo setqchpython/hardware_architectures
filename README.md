@@ -12,3 +12,5 @@
 * [Интерфейсы передачи данных](homework/01_basics/data_interfaces/report.md)
 
 * [Булевы выражения](homework/01_basics/logic_expressions/report.md)
+
+* [Архитектура GPU](homework/02_hardware/gpu_architecture/report.md)
