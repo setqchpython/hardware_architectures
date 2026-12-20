@@ -22,3 +22,5 @@
 * [Блок питания и охлаждение](homework/02_hardware/power_and_cooling/report.md)
 
 * [Аппаратная виртуализация](homework/02_hardware/virtualization_io/report%20hard%20virt.md)
+
+* [Интерфейсы и топологии ввода-вывода](homework/02_hardware/virtualization_io/report%20i-o%20system.md)
