@@ -48,3 +48,5 @@
 * [Навигация в BIOS и UEFI](practice/03_bios/bios_uefi/report.md)
 
 * [Диагностика параметров UEFI](practice/03_bios/uefi_bios_diagnostics/report.md)
+
+* [Телеметрия Arduino Uno](practice/04_arduino/report.md)
