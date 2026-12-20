@@ -30,3 +30,7 @@
 * [№09. Аппаратная диагностика](homework/02_hardware/diagnostics/report.md)
 
 * [№83. Измерение производительности процессора](practice/01_processor_memory/cpu_benchmark/report.md)
+
+## Практические работы
+
+* [Рабочий цикл и прерывания](practice/01_processor_memory/cpu_basics/report_01.md)
