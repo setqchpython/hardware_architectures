@@ -42,3 +42,5 @@
 * [Организация ввода-вывода](practice/02_io_systems/input_output_systems/report.md)
 
 * [Синтез логических схем](practice/02_io_systems/logic_gates/report.md)
+
+* [Самостоятельная работа по архитектуре](practice/02_io_systems/independent_work/report.md)
