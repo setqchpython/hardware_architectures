@@ -34,3 +34,5 @@
 ## Практические работы
 
 * [Рабочий цикл и прерывания](practice/01_processor_memory/cpu_basics/report_01.md)
+
+* [Устройство процессора и система команд](practice/01_processor_memory/cpu_basics/report_02.md)
