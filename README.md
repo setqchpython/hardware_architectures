@@ -50,3 +50,5 @@
 * [Диагностика параметров UEFI](practice/03_bios/uefi_bios_diagnostics/report.md)
 
 * [Телеметрия Arduino Uno](practice/04_arduino/report.md)
+
+* [Производительность накопителей и SMART](homework/02_hardware/memory_tasks/performance.md)
