@@ -52,3 +52,7 @@
 * [Телеметрия Arduino Uno](practice/04_arduino/report.md)
 
 * [Производительность накопителей и SMART](homework/02_hardware/memory_tasks/performance.md)
+
+## Зачёт
+
+[Билет 10 и материалы зачёта](Зачет/)
