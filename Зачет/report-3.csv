@@ -1,0 +1,12 @@
+key,count,first_seen,last_seen,title
+browser:safari:127.0.0.1,7,2026-12-21T12:20:44,2026-12-21T12:58:20,PersonalMonitor
+browser:safari:github.com,7,2026-12-21T12:21:16,2026-12-21T12:55:32,bileti/architect.md at main · yaroslavrychikin-crypto/bileti
+app:terminal,5,2026-12-21T11:48:06,2026-12-21T12:13:15,terminal
+app:com.openai.codex,5,2026-12-21T12:18:24,2026-12-21T12:58:50,Запустить monitor.py на Mac
+browser:safari:telemost.yandex.ru,5,2026-12-21T12:21:13,2026-12-21T12:39:28,Идёт звонок · Яндекс Телемост
+app:chatgpt,2,2026-12-21T11:49:21,2026-12-21T12:08:40,chatgpt
+browser:safari:journal.top-academy.ru,2,2026-12-21T12:20:45,2026-12-21T12:20:57,Journal
+browser:safari:www.drawio.com,2,2026-12-21T12:47:23,2026-12-21T12:48:05,draw io - Google Search
+browser:safari:app.diagrams.net,2,2026-12-21T12:48:07,2026-12-21T12:56:43,Без названия
+app:finder,1,2026-12-21T12:11:54,2026-12-21T12:11:54,finder
+browser:safari:www.google.com,1,2026-12-21T12:47:20,2026-12-21T12:47:20,Начальная страница
